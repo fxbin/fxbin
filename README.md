@@ -19,7 +19,7 @@ I care about what happens after the demo — turning LLM capabilities into syste
 ## Selected Projects
 
 - [**TopicEye**](https://github.com/fxbin/TopicEye) — Multi-source topic radar with LLM scoring, trend tracking, and daily/weekly digests
-- [**virtual-intelligent-dev-team**](https://github.com/fxbin/virtual-intelligent-dev-team) — Evidence-driven engineering verification skills for coding agents (review, benchmarks, release gates)
+- [**DevProof**](https://github.com/fxbin/devproof) — Evidence-driven engineering verification skills for coding agents (review, benchmarks, release gates)
 - [**star-knowledge-base**](https://github.com/fxbin/star-knowledge-base) — Turn GitHub Stars into an agent-searchable code toolbox via MCP, Skills, and GitHub Pages
 - [**pi-learn**](https://github.com/fxbin/pi-learn) — Building an agent harness from scratch through source-level walkthroughs
 
