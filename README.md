@@ -2,67 +2,41 @@
 
 # fxbin · 大痴小乙
 
-### Java × AI Agent × Systems
+**AI Agent Engineering × Developer Tools**
 
-**Building reliable agentic systems, developer tools, and AI-native products.**
+Building reliable agentic systems, developer tools, and AI-native software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-fxbin-181717?style=flat-square&logo=github)](https://github.com/fxbin)
 [![Email](https://img.shields.io/badge/Email-fxbin123%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fxbin123@gmail.com)
 
 </div>
 
 ---
 
-## 👋 About Me
+Backend & systems engineer (**9+ years in Java**), now building across **Python, TypeScript, and Go**.
 
-I'm a backend engineer with **9+ years of Java experience**, now focused on **AI Agent application engineering**.
+I care about what happens after the demo — turning LLM capabilities into systems that are **verified, constrained, and shipped** in real workflows.
 
-I work at the boundary between mature software engineering and LLM-based systems — turning model capabilities into systems that can actually connect to **tools, data, permissions, workflows, and production environments**.
+## Selected Projects
 
-My current interests are not limited to building demos. I care more about how agents are **orchestrated, observed, constrained, evolved, and shipped**.
-
-> From backend systems to agentic systems.
-
-## 🎯 Current Focus
-
-- **Agent Architecture** — Agent Loop, ReAct, planning, tool orchestration, multi-agent collaboration
-- **Context & Memory** — context engineering, memory compression, long-running task state
-- **Tool Ecosystem** — Tool Calling, MCP, Skills, Agent Gateway, AI IDE integration
-- **Knowledge & Data** — RAG, retrieval pipelines, structured / analytical data access
-- **Product Engineering** — turning AI capabilities into maintainable, production-ready products
+- [**TopicEye**](https://github.com/fxbin/TopicEye) — Multi-source topic radar with LLM scoring, trend tracking, and daily/weekly digests
+- [**virtual-intelligent-dev-team**](https://github.com/fxbin/virtual-intelligent-dev-team) — Evidence-driven engineering verification skills for coding agents (review, benchmarks, release gates)
+- [**star-knowledge-base**](https://github.com/fxbin/star-knowledge-base) — Turn GitHub Stars into an agent-searchable code toolbox via MCP, Skills, and GitHub Pages
+- [**pi-learn**](https://github.com/fxbin/pi-learn) — Building an agent harness from scratch through source-level walkthroughs
 
 ---
 
-## 📊 GitHub Analytics
-
 <p align="center">
   <img
-    height="180"
+    height="165"
     src="https://github-readme-stats-fast.vercel.app/api?username=fxbin&show_icons=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage&theme=transparent&hide_border=true"
     alt="fxbin GitHub Stats"
   />
   <img
-    height="180"
+    height="165"
     src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fxbin&layout=compact&langs_count=8&theme=transparent&hide_border=true"
     alt="fxbin Top Languages"
   />
 </p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api/streak/?username=fxbin&theme=transparent&hide_border=true"
-    alt="fxbin GitHub Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fxbin&theme=github-compact&hide_border=true&area=true"
-    alt="fxbin GitHub Activity Graph"
-  />
-</p>
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -71,11 +45,3 @@ My current interests are not limited to building demos. I care more about how ag
     <img alt="fxbin contribution snake" src="https://raw.githubusercontent.com/fxbin/fxbin/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-
----
-
-<div align="center">
-
-**Build things. Learn deeply. Keep evolving.**
-
-</div>
